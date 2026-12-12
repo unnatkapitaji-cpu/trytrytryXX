@@ -1,0 +1,23 @@
+{
+  "name": "igtgwp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@distube/ytdl-core": "^4.16.12",
+    "@whiskeysockets/baileys": "^7.0.0-rc14",
+    "baileys-caller": "github:SheIITear/baileys-caller",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongodb": "^7.5.0",
+    "pino": "^10.3.1",
+    "qrcode": "^1.5.4",
+    "yt-search": "^2.13.1"
+  }
+}
